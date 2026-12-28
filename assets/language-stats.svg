@@ -4,79 +4,79 @@
 <style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect x="1" y="1" width="958" height="632" rx="18" fill="#111820" stroke="#29333E"/>
 <text x="28" y="34" font-size="14" fill="#72B7D4" text-anchor="start">PUBLIC PORTFOLIO  /  LANGUAGE ANALYTICS</text>
-<text x="28" y="64" font-size="19" fill="#EEF3F6" text-anchor="start">18 public projects  ·  17 detected languages</text>
+<text x="28" y="64" font-size="19" fill="#EEF3F6" text-anchor="start">18 public projects  ·  18 detected languages</text>
 <rect x="28" y="82" width="904" height="13" rx="6" fill="#354451"/>
-<rect x="28.000" y="82" width="692.855" height="13" fill="#72B7D4"/>
-<rect x="720.855" y="82" width="176.386" height="13" fill="#57C0B2"/>
-<rect x="897.241" y="82" width="14.854" height="13" fill="#D9A66C"/>
-<rect x="912.095" y="82" width="8.092" height="13" fill="#A7A1E8"/>
-<rect x="920.187" y="82" width="3.681" height="13" fill="#8FB9A4"/>
-<rect x="923.868" y="82" width="2.993" height="13" fill="#E5A7A0"/>
-<rect x="926.862" y="82" width="2.307" height="13" fill="#93A4B9"/>
-<rect x="929.168" y="82" width="1.388" height="13" fill="#D8C582"/>
-<rect x="930.557" y="82" width="0.290" height="13" fill="#91C7DB"/>
-<rect x="930.846" y="82" width="0.289" height="13" fill="#B5A3CC"/>
+<rect x="28.000" y="82" width="664.110" height="13" fill="#72B7D4"/>
+<rect x="692.110" y="82" width="200.291" height="13" fill="#57C0B2"/>
+<rect x="892.401" y="82" width="21.659" height="13" fill="#D9A66C"/>
+<rect x="914.060" y="82" width="7.564" height="13" fill="#A7A1E8"/>
+<rect x="921.623" y="82" width="3.211" height="13" fill="#8FB9A4"/>
+<rect x="924.834" y="82" width="2.611" height="13" fill="#E5A7A0"/>
+<rect x="927.445" y="82" width="2.012" height="13" fill="#93A4B9"/>
+<rect x="929.457" y="82" width="1.211" height="13" fill="#D8C582"/>
+<rect x="930.668" y="82" width="0.268" height="13" fill="#91C7DB"/>
+<rect x="930.936" y="82" width="0.252" height="13" fill="#B5A3CC"/>
 <text x="28" y="126" font-size="11" fill="#8E9AA7" text-anchor="start">LANGUAGE</text>
 <text x="250" y="126" font-size="11" fill="#8E9AA7" text-anchor="start">SHARE OF DETECTED BYTES</text>
 <text x="932" y="126" font-size="11" fill="#8E9AA7" text-anchor="end">REPOSITORIES</text>
 <circle cx="34" cy="147" r="5" fill="#72B7D4"/>
 <text x="48" y="151" font-size="14" fill="#EEF3F6" text-anchor="start">Python</text>
 <rect x="250" y="139" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="139" width="383.216" height="9" rx="4" fill="#72B7D4"/>
-<text x="815" y="151" font-size="14" fill="#EEF3F6" text-anchor="end">76.6%</text>
+<rect x="250" y="139" width="367.318" height="9" rx="4" fill="#72B7D4"/>
+<text x="815" y="151" font-size="14" fill="#EEF3F6" text-anchor="end">73.5%</text>
 <text x="932" y="151" font-size="14" fill="#C7D3DE" text-anchor="end">17 / 18</text>
 <circle cx="34" cy="190" r="5" fill="#57C0B2"/>
 <text x="48" y="194" font-size="14" fill="#EEF3F6" text-anchor="start">TypeScript</text>
 <rect x="250" y="182" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="182" width="97.559" height="9" rx="4" fill="#57C0B2"/>
-<text x="815" y="194" font-size="14" fill="#EEF3F6" text-anchor="end">19.5%</text>
+<rect x="250" y="182" width="110.780" height="9" rx="4" fill="#57C0B2"/>
+<text x="815" y="194" font-size="14" fill="#EEF3F6" text-anchor="end">22.2%</text>
 <text x="932" y="194" font-size="14" fill="#C7D3DE" text-anchor="end">10 / 18</text>
 <circle cx="34" cy="233" r="5" fill="#D9A66C"/>
 <text x="48" y="237" font-size="14" fill="#EEF3F6" text-anchor="start">JavaScript</text>
 <rect x="250" y="225" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="225" width="8.216" height="9" rx="4" fill="#D9A66C"/>
-<text x="815" y="237" font-size="14" fill="#EEF3F6" text-anchor="end">1.6%</text>
+<rect x="250" y="225" width="11.979" height="9" rx="4" fill="#D9A66C"/>
+<text x="815" y="237" font-size="14" fill="#EEF3F6" text-anchor="end">2.4%</text>
 <text x="932" y="237" font-size="14" fill="#C7D3DE" text-anchor="end">9 / 18</text>
 <circle cx="34" cy="276" r="5" fill="#A7A1E8"/>
 <text x="48" y="280" font-size="14" fill="#EEF3F6" text-anchor="start">CSS</text>
 <rect x="250" y="268" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="268" width="4.476" height="9" rx="4" fill="#A7A1E8"/>
-<text x="815" y="280" font-size="14" fill="#EEF3F6" text-anchor="end">0.9%</text>
+<rect x="250" y="268" width="4.183" height="9" rx="4" fill="#A7A1E8"/>
+<text x="815" y="280" font-size="14" fill="#EEF3F6" text-anchor="end">0.8%</text>
 <text x="932" y="280" font-size="14" fill="#C7D3DE" text-anchor="end">10 / 18</text>
 <circle cx="34" cy="319" r="5" fill="#8FB9A4"/>
 <text x="48" y="323" font-size="14" fill="#EEF3F6" text-anchor="start">Rust</text>
 <rect x="250" y="311" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="311" width="2.036" height="9" rx="4" fill="#8FB9A4"/>
+<rect x="250" y="311" width="1.776" height="9" rx="4" fill="#8FB9A4"/>
 <text x="815" y="323" font-size="14" fill="#EEF3F6" text-anchor="end">0.4%</text>
 <text x="932" y="323" font-size="14" fill="#C7D3DE" text-anchor="end">1 / 18</text>
 <circle cx="34" cy="362" r="5" fill="#E5A7A0"/>
 <text x="48" y="366" font-size="14" fill="#EEF3F6" text-anchor="start">Jupyter Notebook</text>
 <rect x="250" y="354" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="354" width="1.656" height="9" rx="4" fill="#E5A7A0"/>
+<rect x="250" y="354" width="1.444" height="9" rx="4" fill="#E5A7A0"/>
 <text x="815" y="366" font-size="14" fill="#EEF3F6" text-anchor="end">0.3%</text>
 <text x="932" y="366" font-size="14" fill="#C7D3DE" text-anchor="end">3 / 18</text>
 <circle cx="34" cy="405" r="5" fill="#93A4B9"/>
 <text x="48" y="409" font-size="14" fill="#EEF3F6" text-anchor="start">PLpgSQL</text>
 <rect x="250" y="397" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="397" width="1.276" height="9" rx="4" fill="#93A4B9"/>
-<text x="815" y="409" font-size="14" fill="#EEF3F6" text-anchor="end">0.3%</text>
+<rect x="250" y="397" width="1.113" height="9" rx="4" fill="#93A4B9"/>
+<text x="815" y="409" font-size="14" fill="#EEF3F6" text-anchor="end">0.2%</text>
 <text x="932" y="409" font-size="14" fill="#C7D3DE" text-anchor="end">2 / 18</text>
 <circle cx="34" cy="448" r="5" fill="#D8C582"/>
 <text x="48" y="452" font-size="14" fill="#EEF3F6" text-anchor="start">PowerShell</text>
 <rect x="250" y="440" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="440" width="0.768" height="9" rx="4" fill="#D8C582"/>
-<text x="815" y="452" font-size="14" fill="#EEF3F6" text-anchor="end">0.2%</text>
+<rect x="250" y="440" width="0.670" height="9" rx="4" fill="#D8C582"/>
+<text x="815" y="452" font-size="14" fill="#EEF3F6" text-anchor="end">0.1%</text>
 <text x="932" y="452" font-size="14" fill="#C7D3DE" text-anchor="end">4 / 18</text>
 <circle cx="34" cy="491" r="5" fill="#91C7DB"/>
 <text x="48" y="495" font-size="14" fill="#EEF3F6" text-anchor="start">HTML</text>
 <rect x="250" y="483" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="483" width="0.160" height="9" rx="4" fill="#91C7DB"/>
+<rect x="250" y="483" width="0.148" height="9" rx="4" fill="#91C7DB"/>
 <text x="815" y="495" font-size="14" fill="#EEF3F6" text-anchor="end">0.0%</text>
 <text x="932" y="495" font-size="14" fill="#C7D3DE" text-anchor="end">4 / 18</text>
 <circle cx="34" cy="534" r="5" fill="#B5A3CC"/>
 <text x="48" y="538" font-size="14" fill="#EEF3F6" text-anchor="start">Lean</text>
 <rect x="250" y="526" width="500" height="9" rx="4" fill="#29333E"/>
-<rect x="250" y="526" width="0.160" height="9" rx="4" fill="#B5A3CC"/>
+<rect x="250" y="526" width="0.139" height="9" rx="4" fill="#B5A3CC"/>
 <text x="815" y="538" font-size="14" fill="#EEF3F6" text-anchor="end">0.0%</text>
 <text x="932" y="538" font-size="14" fill="#C7D3DE" text-anchor="end">1 / 18</text>
 <text x="28" y="588" font-size="13" fill="#C7D3DE" text-anchor="start">Other detected languages: 0.1%</text>
